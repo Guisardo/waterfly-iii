@@ -1333,6 +1333,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "Lokalna zbirka podatkov ni na voljo, računov ni mogoče prikazati. Poskusite znova čez trenutek.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "Sinhroniziranje...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

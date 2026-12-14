@@ -1082,6 +1082,10 @@ class SSl extends S {
   String get syncSettingsSyncNowButton => 'Sinhroniziraj zdaj';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Lokalna zbirka podatkov ni na voljo, računov ni mogoče prikazati. Poskusite znova čez trenutek.';
+
+  @override
   String get syncNotificationSyncing => 'Sinhroniziranje...';
 
   @override

@@ -1538,6 +1538,7 @@ class _TransactionPageState extends State<TransactionPage>
                         e,
                         stackTrace,
                       );
+                      _notifyDatabaseUnavailable(e);
                       return const Iterable<AutocompleteAccount>.empty();
                     }
                   },
@@ -1629,6 +1630,7 @@ class _TransactionPageState extends State<TransactionPage>
                           e,
                           stackTrace,
                         );
+                        _notifyDatabaseUnavailable(e);
                         return const Iterable<AutocompleteAccount>.empty();
                       }
                     },
@@ -1758,6 +1760,25 @@ class _TransactionPageState extends State<TransactionPage>
         });
       }
     }
+  }
+
+  DateTime? _lastDatabaseNotice;
+
+  /// Tells the user the local database is unavailable, instead of letting the
+  /// account list look empty. Throttled so typing does not stack snackbars.
+  void _notifyDatabaseUnavailable(Object error) {
+    if (error is! DatabaseUnavailableException || !mounted) {
+      return;
+    }
+    final DateTime now = DateTime.now();
+    final DateTime? last = _lastDatabaseNotice;
+    if (last != null && now.difference(last) < const Duration(seconds: 10)) {
+      return;
+    }
+    _lastDatabaseNotice = now;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(S.of(context).transactionDatabaseUnavailable)),
+    );
   }
 
   void checkTXType() {
@@ -1902,6 +1923,7 @@ class _TransactionPageState extends State<TransactionPage>
                                             e,
                                             stackTrace,
                                           );
+                                          _notifyDatabaseUnavailable(e);
                                           return const Iterable<
                                             AutocompleteAccount
                                           >.empty();
@@ -1964,6 +1986,7 @@ class _TransactionPageState extends State<TransactionPage>
                                             e,
                                             stackTrace,
                                           );
+                                          _notifyDatabaseUnavailable(e);
                                           return const Iterable<
                                             AutocompleteAccount
                                           >.empty();

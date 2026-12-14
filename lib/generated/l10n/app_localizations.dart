@@ -1824,6 +1824,12 @@ abstract class S {
   /// **'Sync Now'**
   String get syncSettingsSyncNowButton;
 
+  /// Snackbar shown in the transaction dialog when the local database cannot be opened
+  ///
+  /// In en, this message translates to:
+  /// **'Local database unavailable, accounts cannot be listed. Try again in a moment.'**
+  String get transactionDatabaseUnavailable;
+
   /// Notification title when sync is in progress
   ///
   /// In en, this message translates to:

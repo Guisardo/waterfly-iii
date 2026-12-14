@@ -1090,6 +1090,10 @@ class SEs extends S {
   String get syncSettingsSyncNowButton => 'Sincronizar ahora';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Base de datos local no disponible, no se pueden listar las cuentas. Inténtalo de nuevo en un momento.';
+
+  @override
   String get syncNotificationSyncing => 'Sincronizando...';
 
   @override

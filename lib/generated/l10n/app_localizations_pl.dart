@@ -1083,6 +1083,10 @@ class SPl extends S {
   String get syncSettingsSyncNowButton => 'Synchronizuj teraz';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Lokalna baza danych jest niedostępna, nie można wyświetlić kont. Spróbuj ponownie za chwilę.';
+
+  @override
   String get syncNotificationSyncing => 'Synchronizowanie...';
 
   @override

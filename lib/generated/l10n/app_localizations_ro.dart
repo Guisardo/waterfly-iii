@@ -1086,6 +1086,10 @@ class SRo extends S {
   String get syncSettingsSyncNowButton => 'Sincronizează acum';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Baza de date locală nu este disponibilă, conturile nu pot fi listate. Încearcă din nou peste un moment.';
+
+  @override
   String get syncNotificationSyncing => 'Sincronizare...';
 
   @override

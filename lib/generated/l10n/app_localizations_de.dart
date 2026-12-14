@@ -1085,6 +1085,10 @@ class SDe extends S {
   String get syncSettingsSyncNowButton => 'Jetzt synchronisieren';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Lokale Datenbank nicht verfügbar, Konten können nicht angezeigt werden. Versuche es gleich noch einmal.';
+
+  @override
   String get syncNotificationSyncing => 'Synchronisiere...';
 
   @override

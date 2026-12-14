@@ -1066,6 +1066,10 @@ class SKo extends S {
   String get syncSettingsSyncNowButton => '지금 동기화';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      '로컬 데이터베이스를 사용할 수 없어 계정을 표시할 수 없습니다. 잠시 후 다시 시도하세요.';
+
+  @override
   String get syncNotificationSyncing => '동기화 중...';
 
   @override

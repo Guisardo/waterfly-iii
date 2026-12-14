@@ -1080,6 +1080,10 @@ class SNl extends S {
   String get syncSettingsSyncNowButton => 'Nu synchroniseren';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Lokale database niet beschikbaar, rekeningen kunnen niet worden getoond. Probeer het zo opnieuw.';
+
+  @override
   String get syncNotificationSyncing => 'Synchroniseren...';
 
   @override

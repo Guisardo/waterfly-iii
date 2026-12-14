@@ -193,6 +193,11 @@ class SyncService extends ChangeNotifier {
     }
 
     _isSyncing = true;
+    _diagSync.info(
+      () =>
+          'sync start force=$forceFullSync entity=$entityType '
+          'forceRetry=$forceRetry',
+    );
     _progressController = StreamController<SyncProgress>.broadcast();
     _lastProgressNotice = null;
     _lastProgressPercent = -1;
@@ -212,7 +217,9 @@ class SyncService extends ChangeNotifier {
 
       // Check if sync is paused
       final String syncEntityType = entityType ?? 'download';
+      _diagSync.info('step isPaused begin');
       final bool isPaused = await retryManager.isPaused(syncEntityType);
+      _diagSync.info('step isPaused done paused=$isPaused');
 
       // If forceRetry is true, reset pause state to allow sync to proceed
       // Don't clear errors here - they will be cleared after successful sync
@@ -271,7 +278,12 @@ class SyncService extends ChangeNotifier {
       }
 
       // Validate credentials
+      _diagSync.info('step authMetadata begin');
       SyncMetadata? authMetadata = await retryManager.getMetadata('auth');
+      _diagSync.info(
+        () =>
+            'step authMetadata done validated=${authMetadata?.credentialsValidated}',
+      );
       if (authMetadata == null || !authMetadata.credentialsValidated) {
         log.config("Validating credentials...");
         final bool valid = await validateCredentials();
@@ -294,8 +306,11 @@ class SyncService extends ChangeNotifier {
         return;
       }
 
+      _diagSync.info('step showSyncStarted begin');
       await notifications.showSyncStarted();
-      await notifications.startKeepAlive();
+      _diagSync.info('step startKeepAlive begin');
+      final bool keepAlive = await notifications.startKeepAlive();
+      _diagSync.info('step startKeepAlive done running=$keepAlive');
 
       // Sync entities
       final List<String> entityTypes = entityType != null

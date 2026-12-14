@@ -1057,6 +1057,9 @@ class SZh extends S {
   String get syncSettingsSyncNowButton => '立即同步';
 
   @override
+  String get transactionDatabaseUnavailable => '本地数据库不可用，无法列出账户。请稍后重试。';
+
+  @override
   String get syncNotificationSyncing => '同步中...';
 
   @override
@@ -2174,6 +2177,9 @@ class SZhTw extends SZh {
 
   @override
   String get syncSettingsSyncNowButton => '立即同步';
+
+  @override
+  String get transactionDatabaseUnavailable => '本機資料庫無法使用，無法列出帳戶。請稍後再試。';
 
   @override
   String get syncNotificationSyncing => '同步中...';

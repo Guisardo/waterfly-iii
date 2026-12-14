@@ -1333,6 +1333,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "پایگاه داده محلی در دسترس نیست و حساب‌ها قابل نمایش نیستند. چند لحظه دیگر دوباره تلاش کنید.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "در حال همگام‌سازی...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

@@ -1333,6 +1333,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "Lokale database niet beschikbaar, rekeningen kunnen niet worden getoond. Probeer het zo opnieuw.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "Synchroniseren...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

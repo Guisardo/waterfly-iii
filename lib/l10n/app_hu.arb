@@ -1333,6 +1333,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "A helyi adatbázis nem érhető el, a számlák nem listázhatók. Próbálja újra egy pillanat múlva.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "Szinkronizálás...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

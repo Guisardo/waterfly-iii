@@ -1079,6 +1079,10 @@ class SDa extends S {
   String get syncSettingsSyncNowButton => 'Synkroniser nu';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Lokal database utilgængelig, konti kan ikke vises. Prøv igen om et øjeblik.';
+
+  @override
   String get syncNotificationSyncing => 'Synkroniserer...';
 
   @override

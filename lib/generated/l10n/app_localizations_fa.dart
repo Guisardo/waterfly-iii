@@ -1075,6 +1075,10 @@ class SFa extends S {
   String get syncSettingsSyncNowButton => 'اکنون همگام‌سازی کنید';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'پایگاه داده محلی در دسترس نیست و حساب‌ها قابل نمایش نیستند. چند لحظه دیگر دوباره تلاش کنید.';
+
+  @override
   String get syncNotificationSyncing => 'در حال همگام‌سازی...';
 
   @override

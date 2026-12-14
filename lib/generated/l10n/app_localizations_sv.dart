@@ -1079,6 +1079,10 @@ class SSv extends S {
   String get syncSettingsSyncNowButton => 'Synkronisera nu';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Lokal databas är inte tillgänglig, konton kan inte visas. Försök igen om en stund.';
+
+  @override
   String get syncNotificationSyncing => 'Synkroniserar...';
 
   @override

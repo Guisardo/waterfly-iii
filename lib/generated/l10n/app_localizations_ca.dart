@@ -1093,6 +1093,10 @@ class SCa extends S {
   String get syncSettingsSyncNowButton => 'Sincronitzar ara';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Base de dades local no disponible, no es poden mostrar els comptes. Torna-ho a provar d\'aquí a un moment.';
+
+  @override
   String get syncNotificationSyncing => 'Sincronitzant...';
 
   @override

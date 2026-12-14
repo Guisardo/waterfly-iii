@@ -1082,6 +1082,10 @@ class SId extends S {
   String get syncSettingsSyncNowButton => 'Sinkronkan sekarang';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Database lokal tidak tersedia, akun tidak dapat ditampilkan. Coba lagi sebentar lagi.';
+
+  @override
   String get syncNotificationSyncing => 'Menyinkronkan...';
 
   @override

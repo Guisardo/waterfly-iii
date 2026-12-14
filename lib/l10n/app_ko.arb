@@ -977,6 +977,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "로컬 데이터베이스를 사용할 수 없어 계정을 표시할 수 없습니다. 잠시 후 다시 시도하세요.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "동기화 중...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

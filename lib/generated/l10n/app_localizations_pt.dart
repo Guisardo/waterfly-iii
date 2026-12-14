@@ -1078,6 +1078,10 @@ class SPt extends S {
   String get syncSettingsSyncNowButton => 'Sincronizar agora';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Base de dados local indisponível, não é possível listar as contas. Tente novamente dentro de instantes.';
+
+  @override
   String get syncNotificationSyncing => 'A sincronizar...';
 
   @override
@@ -2228,6 +2232,10 @@ class SPtBr extends SPt {
 
   @override
   String get syncSettingsSyncNowButton => 'Sincronizar agora';
+
+  @override
+  String get transactionDatabaseUnavailable =>
+      'Banco de dados local indisponível, não foi possível listar as contas. Tente novamente em instantes.';
 
   @override
   String get syncNotificationSyncing => 'Sincronizando...';

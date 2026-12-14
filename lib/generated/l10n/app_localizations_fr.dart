@@ -1095,6 +1095,10 @@ class SFr extends S {
   String get syncSettingsSyncNowButton => 'Synchroniser maintenant';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Base de données locale indisponible, impossible de lister les comptes. Réessayez dans un instant.';
+
+  @override
   String get syncNotificationSyncing => 'Synchronisation...';
 
   @override

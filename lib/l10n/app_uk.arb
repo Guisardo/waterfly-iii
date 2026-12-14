@@ -373,6 +373,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "Локальна база даних недоступна, список рахунків неможливо показати. Спробуйте ще раз за мить.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "Синхронізація...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

@@ -1078,6 +1078,10 @@ class STr extends S {
   String get syncSettingsSyncNowButton => 'Şimdi senkronize et';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Yerel veritabanı kullanılamıyor, hesaplar listelenemiyor. Birazdan tekrar deneyin.';
+
+  @override
   String get syncNotificationSyncing => 'Senkronize ediliyor...';
 
   @override

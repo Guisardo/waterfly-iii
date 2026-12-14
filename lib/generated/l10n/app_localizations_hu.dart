@@ -1092,6 +1092,10 @@ class SHu extends S {
   String get syncSettingsSyncNowButton => 'Szinkronizálás most';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'A helyi adatbázis nem érhető el, a számlák nem listázhatók. Próbálja újra egy pillanat múlva.';
+
+  @override
   String get syncNotificationSyncing => 'Szinkronizálás...';
 
   @override

@@ -1078,6 +1078,10 @@ class SEn extends S {
   String get syncSettingsSyncNowButton => 'Sync Now';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Local database unavailable, accounts cannot be listed. Try again in a moment.';
+
+  @override
   String get syncNotificationSyncing => 'Syncing...';
 
   @override

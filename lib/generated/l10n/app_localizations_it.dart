@@ -1084,6 +1084,10 @@ class SIt extends S {
   String get syncSettingsSyncNowButton => 'Sincronizza ora';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Database locale non disponibile, impossibile elencare i conti. Riprova tra un momento.';
+
+  @override
   String get syncNotificationSyncing => 'Sincronizzazione...';
 
   @override

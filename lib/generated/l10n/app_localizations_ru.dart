@@ -1091,6 +1091,10 @@ class SRu extends S {
   String get syncSettingsSyncNowButton => 'Синхронизировать сейчас';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Локальная база данных недоступна, список счетов не может быть показан. Повторите попытку через минуту.';
+
+  @override
   String get syncNotificationSyncing => 'Синхронизация...';
 
   @override

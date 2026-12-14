@@ -1084,6 +1084,10 @@ class SCs extends S {
   String get syncSettingsSyncNowButton => 'Synchronizovat nyní';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Místní databáze není dostupná, účty nelze zobrazit. Zkuste to za chvíli znovu.';
+
+  @override
   String get syncNotificationSyncing => 'Synchronizace...';
 
   @override

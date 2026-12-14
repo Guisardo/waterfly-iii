@@ -189,6 +189,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "Base de dados local indisponível, não é possível listar as contas. Tente novamente dentro de instantes.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "A sincronizar...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

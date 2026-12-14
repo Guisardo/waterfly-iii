@@ -1246,6 +1246,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "Database lokal tidak tersedia, akun tidak dapat ditampilkan. Coba lagi sebentar lagi.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "Menyinkronkan...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"

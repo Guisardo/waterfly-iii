@@ -1081,6 +1081,10 @@ class SUk extends S {
   String get syncSettingsSyncNowButton => 'Синхронізувати зараз';
 
   @override
+  String get transactionDatabaseUnavailable =>
+      'Локальна база даних недоступна, список рахунків неможливо показати. Спробуйте ще раз за мить.';
+
+  @override
   String get syncNotificationSyncing => 'Синхронізація...';
 
   @override

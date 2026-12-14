@@ -1333,6 +1333,10 @@
     "@syncSettingsSyncNowButton": {
         "description": "Button text to trigger manual sync"
     },
+    "transactionDatabaseUnavailable": "Base de dades local no disponible, no es poden mostrar els comptes. Torna-ho a provar d'aquí a un moment.",
+    "@transactionDatabaseUnavailable": {
+        "description": "Snackbar shown in the transaction dialog when the local database cannot be opened"
+    },
     "syncNotificationSyncing": "Sincronitzant...",
     "@syncNotificationSyncing": {
         "description": "Notification title when sync is in progress"
